@@ -2,15 +2,15 @@ Config = {}
 
 Config.debug = false
 
-Config.UPDATE_SPEED = 15
+Config.UPDATE_SPEED = 15 -- put it at 0.6 if you dont care about performance
 Config.DELAY_SPEED = 1500
 -- labelDistance must be greater than autoCompleteOnArrival to prevent a bug where the waypoint disappear before the label is shown
 Config.targetCoords = {
-    ["startcarrier"] = {
-        coords = vector3(1932.688477, 5157.644043, 44.791149), -- waypoint coords
-        label = "Thermite Pickup", -- label text
-        labelDistance = 35.0, -- label distance
-        autoCompleteOnArrival = 30.0, -- auto remove waypoint on arrival, false to disable, distance in meters
+    ["home"] = {
+        coords = vector3(2829.993896, 1474.732544, 24.555395), -- waypoint coords
+        label = "Home", -- label text
+        labelDistance = 10.0, -- label distance
+        autoCompleteOnArrival = 5.0, -- auto remove waypoint on arrival, false to disable, distance in meters
         glowDistance = 70.0,
         show = false, -- show on load
         glow_obj = nil -- object to glow
@@ -34,24 +34,6 @@ Config.targetCoords = {
         glow_obj = `po1_03_ramp011`
     },
     ["test2"] = {
-        coords = vector3(2123.456789, 1789.012345, 32.345678),
-        label = "test2",
-        labelDistance = 10.0,
-        autoCompleteOnArrival = 5.0, -- auto remove waypoint on arrival, false to disable, distance in meters
-        glowDistance = 70.0,
-        show = false,
-        glow_obj = nil
-    },
-    ["test3"] = {
-        coords = vector3(2123.456789, 1789.012345, 32.345678),
-        label = "test2",
-        labelDistance = 10.0,
-        autoCompleteOnArrival = 5.0, -- auto remove waypoint on arrival, false to disable, distance in meters
-        glowDistance = 70.0,
-        show = false,
-        glow_obj = nil
-    },
-    ["test4"] = {
         coords = vector3(2123.456789, 1789.012345, 32.345678),
         label = "test2",
         labelDistance = 10.0,
